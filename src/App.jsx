@@ -399,21 +399,7 @@ function Total2({ rows }) {
 // ─── Formula Info ─────────────────────────────────────────────────────────────
 function FormulaCard() {
   return (
-    <div className="glass-card rounded-2xl p-5 grid grid-cols-1 sm:grid-cols-3 gap-3">
-      <div className="flex items-center gap-3 bg-yellow-500/10 rounded-xl px-4 py-3">
-        <div className="text-2xl font-black text-yellow-400">1</div>
-        <div>
-          <div className="text-white/80 text-sm font-semibold">CS → HL</div>
-          <div className="text-white/40 text-xs mt-0.5">CS × Faktor = <span className="text-emerald-400">HL</span></div>
-        </div>
-      </div>
-      <div className="flex items-center gap-3 bg-yellow-500/10 rounded-xl px-4 py-3">
-        <div className="text-2xl font-black text-yellow-400">2</div>
-        <div>
-          <div className="text-white/80 text-sm font-semibold">HL → CS</div>
-          <div className="text-white/40 text-xs mt-0.5">HL ÷ Faktor = <span className="text-emerald-400">CS</span> (dibulatkan)</div>
-        </div>
-      </div>
+    <div className="glass-card rounded-2xl p-5 flex items-center justify-center">
       <div className="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3">
         <div className="w-3 h-3 rounded-full bg-yellow-400 shrink-0"></div>
         <div className="text-white/50 text-xs">
@@ -453,10 +439,6 @@ export default function App() {
             </svg>
             Kalkulator Konversi SKU
           </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            <span className="text-yellow-400">CS</span> ↔ <span className="text-emerald-400">HL</span> Converter
-          </h1>
-          <p className="text-white/40 text-sm">Perhitungan konversi Casis ↔ Hekto Liter berdasarkan SKU Barang</p>
         </div>
 
         <FormulaCard />
@@ -464,7 +446,6 @@ export default function App() {
         <ConverterTable2 rows={rows2} onRowChange={handleChange2} onAddRow={handleAdd2} onDeleteRow={handleDelete2} />
 
         <div className="text-center text-white/20 text-xs pb-4 space-y-1">
-          <div>CS = Casis (pack) &nbsp;|&nbsp; HL = Hekto Liter &nbsp;|&nbsp; SKU = Kode Barang</div>
           <div className="text-white/30">
             © {new Date().getFullYear()} <span className="text-yellow-500/60 font-semibold">Bian Albaihaqi</span>. All rights reserved.
           </div>
